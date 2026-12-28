@@ -1,6 +1,6 @@
 # CENG 201 — Lab 7: Recursive Algorithms and Sorting Algorithms
 
-**Student Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
+**Student Name:** ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
 **Date:** 30/11/2026  
 

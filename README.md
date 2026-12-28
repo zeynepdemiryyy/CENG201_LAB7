@@ -2,8 +2,7 @@
 
 **Student Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
-**Date:** 11/30/2026  
-**GitHub Username:** zeynepdemiryyy
+**Date:** 30/11/2026  
 
 ## Project structure
 

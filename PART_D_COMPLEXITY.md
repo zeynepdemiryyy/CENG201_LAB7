@@ -1,6 +1,6 @@
 # Part D — Complexity Analysis
 
-**Student Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
+**Student Name:**  ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
 **Date:** 11/30/2026
 
